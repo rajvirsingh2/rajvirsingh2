@@ -1,114 +1,129 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=220&section=header&text=Rajvir%20Singh&fontSize=58&fontColor=FFFFFF&animation=fadeIn&desc=Android%20%7C%20Systems%20%7C%20Machine%20Learning&descAlignY=64&descSize=20&fontAlignY=38"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE4E6,50:E9D5FF,100:CFFAFE&height=225&section=header&text=Rajvir%20Singh&fontSize=60&fontColor=5B4B6B&animation=fadeIn&desc=Android%20%20%E2%9C%BF%20%20Systems%20%20%E2%9C%BF%20%20Machine%20Learning&descAlignY=64&descSize=18&descColor=725A7A&fontAlignY=38"/>
 
   <a href="https://portfolio-rajvir.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Shipping+production-grade+Android+apps;Contributing+to+Scribe+and+Wikimedia+Commons;Building+low-latency+C%2B%2B+systems;Exploring+LLMs%2C+CV%2C+and+distributed+systems" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=20&duration=2800&pause=1000&color=B56576&center=true&vCenter=true&width=720&lines=hi%2C+i'm+rajvir+%E2%9C%BF;making+thoughtful+android+apps;contributing+to+open+source;building+tiny%2C+fast+systems;curious+about+ml+and+the+world" alt="Hi, I'm Rajvir"/>
   </a>
 
-  <br/>
+  <p><i>student, builder & open-source enthusiast — making useful things with a little bit of wonder ✿</i></p>
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=safari&logoColor=22D3EE)](https://portfolio-rajvir.vercel.app)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajvir-singh-007303257)
-  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajvirsingh1009f@gmail.com)
-  [![Twitter](https://img.shields.io/badge/Twitter-1D9BF0?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/rajvir_s_ingh)
+  [![Portfolio](https://img.shields.io/badge/portfolio-FFF1F2?style=flat-square&logo=safari&logoColor=B56576)](https://portfolio-rajvir.vercel.app)
+  [![LinkedIn](https://img.shields.io/badge/linkedin-F3E8FF?style=flat-square&logo=linkedin&logoColor=7C5A9E)](https://linkedin.com/in/rajvir-singh-007303257)
+  [![Gmail](https://img.shields.io/badge/say%20hello-ECFEFF?style=flat-square&logo=gmail&logoColor=498A91)](mailto:rajvirsingh1009f@gmail.com)
+  [![Twitter](https://img.shields.io/badge/twitter-FDF2F8?style=flat-square&logo=x&logoColor=B56576)](https://twitter.com/rajvir_s_ingh)
 </div>
 
 <br/>
 
-## About
+## a little about me
 
-I am an integrated B.Tech + M.Tech student in Information Technology at **ABV-IIITM Gwalior**, working across Android, systems engineering, and machine learning.
+I’m Rajvir, an integrated B.Tech + M.Tech student in Information Technology at **ABV-IIITM Gwalior**. I like making software that feels thoughtful on the surface and works beautifully under the hood.
 
-- Building and reviewing Kotlin/Android code for **Scribe-Android** and **Wikimedia Commons**
-- Designing an **ultra-low-latency C++23 electronic exchange** with lock-free concurrency
-- Building **Ascend**, an offline-first Android RPG with a Go backend and fine-tuned LLM
-- Exploring continual learning and computer vision for evolving deepfake threats
-- Selected for **Amazon ML Summer School 2025**
-
-<br/>
-
-## Current Focus
-
-```text
-ANDROID          Kotlin  •  Jetpack Compose  •  Room  •  Clean Architecture
-SYSTEMS          C++23  •  Lock-free queues  •  Event sourcing  •  Go
-MACHINE LEARNING PyTorch • Hugging Face • LoRA/QLoRA • Computer Vision
-OPEN SOURCE      Android  •  Reliability  •  Regression tests  •  Developer experience
-```
+- 📱 &nbsp;Building Android apps with Kotlin and Jetpack Compose
+- 🌱 &nbsp;Contributing fixes and features to **Scribe** and **Wikimedia Commons**
+- ⚡ &nbsp;Exploring fast, low-level systems with modern C++
+- 🤖 &nbsp;Playing with machine learning, continual learning, and computer vision
+- 🎓 &nbsp;Selected for **Amazon ML Summer School 2025**
 
 <br/>
 
-## Featured Work
+## things i'm tinkering with
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [**Elect Exchange**](https://github.com/rajvirsingh2/elect-exchange) | A from-scratch C++23 trading exchange with price-time matching, lock-free rings, event sourcing, and live market data. Benchmarks show a **279 ns** end-to-end matching path. | `C++23` `CMake` `epoll` `lock-free` |
-| [**Ascend**](https://github.com/rajvirsingh2/ascend) | An offline-first gamified Android app with a Go API, Redis streams, PostgreSQL, and a fine-tuned Phi-3 Mini/LoRA engine. | `Kotlin` `Compose` `Go` `Redis` `PostgreSQL` |
-| [**Portfolio**](https://github.com/rajvirsingh2/portfolio-rajvir) | A responsive 3D portfolio with live open-source contribution tracking and weekly GitHub sync. | `Next.js` `TypeScript` `Tailwind` |
-| [**Adaptive Deepfake Detection**](https://github.com/rajvirsingh2) | Continual-learning research for evolving deepfake threats using UMAP/HDBSCAN task discovery and benchmarked CL strategies. | `Python` `PyTorch` `UMAP` `HDBSCAN` |
+<div align="center">
 
-<br/>
+`🌷 Android` &nbsp; `🧸 Systems` &nbsp; `🪻 Machine learning` &nbsp; `☁️ Open source`
 
-## Open-Source Activity
+<sub>Kotlin · Compose · C++23 · Go · PyTorch · Hugging Face</sub>
 
-Recent merged pull requests with [**Wikimedia Commons**](https://github.com/commons-app/apps-android-commons) and [**Scribe-Android**](https://github.com/scribe-org/Scribe-Android):
-
-- Fixed MediaInfo depiction editing so statement metadata, qualifiers, references, and ranks are preserved
-- Added stable Wikidata-based Nearby bookmarks and backup/restore migration coverage
-- Fixed incomplete language database crashes and preserved typed words during emoji insertion
-- Improved failed download retries and update-check state in Scribe
-- Fixed Commons backup category serialization and `audio/wav` share handling
+</div>
 
 <br/>
 
-## Tech Stack
+## little projects, big ideas
 
 <table>
   <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=kotlin,cpp,c,python,go,java,js,ts&theme=dark"/>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/rajvirsingh2/elect-exchange">Elect Exchange</a></h3>
+      <p>A C++23 trading exchange built from scratch: price-time matching, lock-free rings, event sourcing, and live market data. Its measured matching path is <b>279 ns</b>.</p>
+      <sub>C++23 · CMake · Linux</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ <a href="https://github.com/rajvirsingh2/ascend">Ascend</a></h3>
+      <p>An offline-first Android RPG that brings together a Go backend, Redis streams, PostgreSQL, and a fine-tuned Phi-3 Mini model.</p>
+      <sub>Kotlin · Compose · Go · ML</sub>
     </td>
   </tr>
   <tr>
-    <td><b>Android</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=androidstudio,gradle,sqlite,firebase&theme=dark"/>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/rajvirsingh2/portfolio-rajvir">My portfolio</a></h3>
+      <p>A playful 3D portfolio, with open-source contributions and pull requests refreshed from GitHub.</p>
+      <sub>Next.js · TypeScript · Tailwind</sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Backend / ML</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=pytorch,redis,postgres,docker,kubernetes,aws&theme=dark"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vscode&theme=dark"/>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/rajvirsingh2">Deepfake detection research</a></h3>
+      <p>Continual-learning experiments for evolving deepfake threats, with UMAP/HDBSCAN task discovery.</p>
+      <sub>Python · PyTorch · Computer vision</sub>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## GitHub Snapshot
+## recent open-source notes
+
+Lately, I’ve been helping make Android apps a little more reliable:
+
+- 🪄 [Preserved metadata when editing Commons depictions](https://github.com/commons-app/apps-android-commons/pull/7644)
+- 📍 [Made Nearby bookmarks stable with Wikidata IDs](https://github.com/commons-app/apps-android-commons/pull/7637)
+- 🛡️ [Prevented Scribe crashes with incomplete language databases](https://github.com/scribe-org/Scribe-Android/pull/900)
+- 🧰 [Kept Commons backup categories through restore](https://github.com/commons-app/apps-android-commons/pull/7620)
+- 🎧 [Fixed WAV audio sharing](https://github.com/commons-app/apps-android-commons/pull/7611)
+
+<br/>
+
+## my little toolbox
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=kotlin,cpp,c,python,go,java,js,ts&theme=light"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Android</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=androidstudio,gradle,sqlite,firebase&theme=light"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend / ML</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=pytorch,redis,postgres,docker,kubernetes,aws&theme=light"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vscode&theme=light"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## a peek at my GitHub
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rajvirsingh2&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajvirsingh2&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rajvirsingh2&show_icons=true&theme=catppuccin_latte&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajvirsingh2&theme=catppuccin_latte&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajvirsingh2&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajvirsingh2&theme=catppuccin-latte&hide_border=true"/>
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajvirsingh2&theme=tokyo-night&hide_border=true&area=true"/>
-</div>
+<div align="center"><sub>thanks for stopping by — hope you find something lovely here ♡</sub></div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rajvirsingh2&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0F172A&height=110&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CFFAFE,50:E9D5FF,100:FFE4E6&height=120&section=footer"/>
