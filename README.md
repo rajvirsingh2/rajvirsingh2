@@ -49,12 +49,13 @@ Recent upstream work spans Android applications, SDK tooling, distributed teleme
 <!-- PR_STATUS_TABLE:START -->
 | [scribe-org/Scribe-Android](https://github.com/scribe-org/Scribe-Android) | [#926](https://github.com/scribe-org/Scribe-Android/pull/926) | `Open` | Fix and localize clipboard image paste |
 | [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) | [#2351](https://github.com/LFDT-web3j/web3j/pull/2351) | `Open` | Reject unsupported typed transaction chain IDs |
-| [open-telemetry/opentelemetry-android](https://github.com/open-telemetry/opentelemetry-android) | [#2416](https://github.com/open-telemetry/opentelemetry-android/pull/2416) | `Open` | Fix Activity lifecycle attribution across distinct instances |
-| [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [#7649](https://github.com/commons-app/apps-android-commons/pull/7649) | `Merged` | Preserve deletion discussions |
+| [open-telemetry/opentelemetry-android](https://github.com/open-telemetry/opentelemetry-android) | [#2416](https://github.com/open-telemetry/opentelemetry-android/pull/2416) | `Open` | Fix Activity screen attribution across distinct instances |
+| [wikimedia/apps-android-wikipedia](https://github.com/wikimedia/apps-android-wikipedia) | [#7282](https://github.com/wikimedia/apps-android-wikipedia/pull/7282) | `Open` | Fix game countdown across daylight-saving transitions |
 | [scribe-org/Scribe-Android](https://github.com/scribe-org/Scribe-Android) | [#909](https://github.com/scribe-org/Scribe-Android/pull/909) | `Merged` | Add clipboard image suggestions |
-| [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [#7644](https://github.com/commons-app/apps-android-commons/pull/7644) | `Merged` | Preserve metadata when editing depictions |
-| [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [#7637](https://github.com/commons-app/apps-android-commons/pull/7637) | `Merged` | Identify Nearby bookmarks with Wikidata IDs |
+| [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [#7649](https://github.com/commons-app/apps-android-commons/pull/7649) | `Merged` | Preserve deletion discussions |
 | [scribe-org/Scribe-Android](https://github.com/scribe-org/Scribe-Android) | [#900](https://github.com/scribe-org/Scribe-Android/pull/900) | `Merged` | Prevent crashes with incomplete language databases |
+| [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [#7644](https://github.com/commons-app/apps-android-commons/pull/7644) | `Merged` | Preserve metadata when editing statements |
+| [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [#7637](https://github.com/commons-app/apps-android-commons/pull/7637) | `Merged` | Identify Nearby bookmarks with Wikidata IDs |
 <!-- PR_STATUS_TABLE:END -->
 
 <sub>Earlier Android fixes also cover Commons backup categories, WAV sharing, emoji insertion, and bookmark stability.</sub>
