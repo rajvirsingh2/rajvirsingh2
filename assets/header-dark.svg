@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" role="img" aria-label="Rajvir Singh — GitHub profile header">
+  <title>Rajvir Singh</title>
+  <defs>
+    <pattern id="dots-dark" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#74627D" opacity="0.45" />
+    </pattern>
+    <linearGradient id="accent-dark" x1="0" x2="1">
+      <stop offset="0" stop-color="#F0A6B8" />
+      <stop offset="1" stop-color="#B9A0E5" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="155" rx="14" fill="#17151D" stroke="#51465B" />
+  <rect x="520" y="1" width="359" height="154" rx="13" fill="url(#dots-dark)" opacity="0.65" />
+  <rect x="26" y="28" width="4" height="100" rx="2" fill="url(#accent-dark)" />
+  <text x="46" y="45" fill="#C5B7CE" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="1.1">RAJVIRSINGH2  /  ANDROID · SYSTEMS · ML</text>
+  <text x="44" y="87" fill="#FFF8FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="650" letter-spacing="-0.7">Rajvir Singh</text>
+  <text x="46" y="116" fill="#C5B7CE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Thoughtful apps, fast systems, and useful open-source fixes.</text>
+  <rect x="526" y="22" width="328" height="112" rx="10" fill="#211D28" stroke="#51465B" />
+  <line x1="526.5" y1="45" x2="853.5" y2="45" stroke="#39313F" />
+  <circle cx="542" cy="33.5" r="3" fill="#F0A6B8" />
+  <circle cx="553" cy="33.5" r="3" fill="#D9B6E8" />
+  <circle cx="564" cy="33.5" r="3" fill="#A9D7D5" />
+  <text x="842" y="37" text-anchor="end" fill="#9B8AA3" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">whoami.sh</text>
+  <text x="540" y="68" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">
+    <tspan fill="#F0A6B8">$</tspan><tspan fill="#BDAFC5"> focus </tspan><tspan fill="#FFF8FC">android · systems · oss</tspan>
+  </text>
+  <text x="540" y="91" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">
+    <tspan fill="#F0A6B8">$</tspan><tspan fill="#BDAFC5"> stack </tspan><tspan fill="#FFF8FC">Kotlin · C++ · Go · Python</tspan>
+  </text>
+  <text x="540" y="114" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">
+    <tspan fill="#F0A6B8">$</tspan><tspan fill="#BDAFC5"> bias  </tspan><tspan fill="#FFF8FC">offline-first, measured work</tspan>
+  </text>
+</svg>
