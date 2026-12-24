@@ -44,9 +44,9 @@ Continual-learning experiments for evolving deepfake threats, using UMAP/HDBSCAN
 
 Recent upstream work spans Android applications, SDK tooling, distributed telemetry, and Java blockchain infrastructure.
 
-| Repository | PR | Status | Scope |
-| :--- | :--- | :--- | :--- |
 <!-- PR_STATUS_TABLE:START -->
+| Repository | PR | Status | Scope |
+| :--- | :---: | :---: | :--- |
 | [scribe-org/Scribe-Android](https://github.com/scribe-org/Scribe-Android) | [#926](https://github.com/scribe-org/Scribe-Android/pull/926) | `Open` | Fix and localize clipboard image paste |
 | [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) | [#2351](https://github.com/LFDT-web3j/web3j/pull/2351) | `Open` | Reject unsupported typed transaction chain IDs |
 | [open-telemetry/opentelemetry-android](https://github.com/open-telemetry/opentelemetry-android) | [#2416](https://github.com/open-telemetry/opentelemetry-android/pull/2416) | `Open` | Fix Activity screen attribution across distinct instances |
@@ -59,6 +59,7 @@ Recent upstream work spans Android applications, SDK tooling, distributed teleme
 <!-- PR_STATUS_TABLE:END -->
 
 <sub>Earlier Android fixes also cover Commons backup categories, WAV sharing, emoji insertion, and bookmark stability.</sub>
+
 
 ### Toolbelt
 
