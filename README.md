@@ -47,7 +47,7 @@ Recent upstream work spans Android applications, SDK tooling, distributed teleme
 <!-- PR_STATUS_TABLE:START -->
 | Repository | PR | Status | Scope |
 | :--- | :---: | :---: | :--- |
-| [scribe-org/Scribe-Android](https://github.com/scribe-org/Scribe-Android) | [#926](https://github.com/scribe-org/Scribe-Android/pull/926) | `Open` | Fix and localize clipboard image paste |
+| [scribe-org/Scribe-Android](https://github.com/scribe-org/Scribe-Android) | [#926](https://github.com/scribe-org/Scribe-Android/pull/926) | `Merged` | Fix and localize clipboard image paste |
 | [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) | [#2351](https://github.com/LFDT-web3j/web3j/pull/2351) | `Open` | Reject unsupported typed transaction chain IDs |
 | [open-telemetry/opentelemetry-android](https://github.com/open-telemetry/opentelemetry-android) | [#2416](https://github.com/open-telemetry/opentelemetry-android/pull/2416) | `Open` | Fix Activity screen attribution across distinct instances |
 | [wikimedia/apps-android-wikipedia](https://github.com/wikimedia/apps-android-wikipedia) | [#7282](https://github.com/wikimedia/apps-android-wikipedia/pull/7282) | `Open` | Fix game countdown across daylight-saving transitions |
